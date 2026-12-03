@@ -2,6 +2,227 @@
   "schemaVersion": 2,
   "data": [
     {
+      "id": "5a1bac56b0da3474cc18",
+      "title": "Togg hisselerinin TVF'ye devir süreci tamamlandı",
+      "summary": "Togg hisselerinin Türkiye Varlık Fonuna (TVF) devri tamamlandı.",
+      "source": "TRT Haber",
+      "feedId": "trt-economy",
+      "url": "https://www.trthaber.com/haber/ekonomi/togg-hisselerinin-tvfye-devir-sureci-tamamlandi-965373.html",
+      "publishedAt": "2026-12-03T17:59:00.000Z",
+      "category": "MACRO",
+      "sentiment": "neutral",
+      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
+      "collectedAt": "2026-12-03T19:28:30.240Z"
+    },
+    {
+      "id": "4f28dbe5bafa447aa396",
+      "title": "İstanbul Havalimanı yolcu trafiğiyle Avrupa'nın zirvesinde",
+      "summary": "İstanbul Havalimanı ekim ayındaki 7,52 milyon yolcu trafiğiyle Avrupa havalimanları arasında ilk sırada yer aldı.",
+      "source": "TRT Haber",
+      "feedId": "trt-economy",
+      "url": "https://www.trthaber.com/haber/ekonomi/istanbul-havalimani-yolcu-trafigiyle-avrupanin-zirvesinde-965371.html",
+      "publishedAt": "2026-12-03T17:35:00.000Z",
+      "category": "MACRO",
+      "sentiment": "neutral",
+      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
+      "collectedAt": "2026-12-03T19:28:30.240Z"
+    },
+    {
+      "id": "8694b1089a5fba1ad651",
+      "title": "Altın günü artışla kapattı",
+      "summary": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 195 bin liraya çıktı.",
+      "source": "TRT Haber",
+      "feedId": "trt-economy",
+      "url": "https://www.trthaber.com/haber/ekonomi/altin-gunu-artisla-kapatti-965358.html",
+      "publishedAt": "2026-12-03T14:14:00.000Z",
+      "category": "BIST",
+      "sentiment": "positive",
+      "sentimentReason": "Varlık veya endeks fiyatında yükseliş",
+      "collectedAt": "2026-12-03T19:28:30.240Z"
+    },
+    {
+      "id": "4f4a8196e452f548e4ce",
+      "title": "Bakan Şimşek kasım ayı dış ticaret verilerini değerlendirdi",
+      "summary": "Hazine ve Maliye Bakanı Mehmet Şimşek, ılımlı iç talep, enerjide yerli ve yenilenebilir kaynak kullanımının artması, altın ithalatındaki düşüş ve ihracattaki dirençli seyir sayesinde, olumsuz dış konjonktüre karşın kasımda yıllıklandırılmış dış ticaret açığının savaş öncesi döneme göre sadece 3,2 milyar dolar yükseldiğini açıkladı.",
+      "source": "TRT Haber",
+      "feedId": "trt-economy",
+      "url": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-kasim-ayi-dis-ticaret-verilerini-degerlendirdi-965341.html",
+      "publishedAt": "2026-12-03T11:47:00.000Z",
+      "category": "MACRO",
+      "sentiment": "negative",
+      "sentimentReason": "Varlık veya endeks fiyatında düşüş",
+      "collectedAt": "2026-12-03T19:28:30.240Z"
+    },
+    {
+      "id": "9a9b0396d5ef218a8aff",
+      "title": "Cevdet Yılmaz: Yıllıklandırılmış ihracatımız Cumhuriyet tarihimizin en yüksek seviyesine yükseldi",
+      "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, \"Kasım ayında ihracatımız geçen yılın aynı ayına göre yüzde 9,1 artarak 24,6 milyar dolara ulaşırken, yıllıklandırılmış ihracatımız 287,7 milyar dolar ile Cumhuriyet tarihimizin en yüksek seviyesine yükselmiştir\" ifadesini kullandı.",
+      "source": "TRT Haber",
+      "feedId": "trt-economy",
+      "url": "https://www.trthaber.com/haber/ekonomi/cevdet-yilmaz-yilliklandirilmis-ihracatimiz-cumhuriyet-tarihimizin-en-yuksek-seviyesine-yukseldi-965339.html",
+      "publishedAt": "2026-12-03T11:38:00.000Z",
+      "category": "MACRO",
+      "sentiment": "neutral",
+      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
+      "collectedAt": "2026-12-03T19:28:30.240Z"
+    },
+    {
+      "id": "922c74be6672553611bc",
+      "title": "DKMP'ye 406 sözleşmeli personel alacak",
+      "summary": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü'nün (DKMP) merkez ve taşra teşkilatında görev yapmak üzere 406 sözleşmeli personel alımı gerçekleştirilecek.",
+      "source": "TRT Haber",
+      "feedId": "trt-economy",
+      "url": "https://www.trthaber.com/haber/ekonomi/dkmpye-406-sozlesmeli-personel-alacak-965333.html",
+      "publishedAt": "2026-12-03T11:02:00.000Z",
+      "category": "MACRO",
+      "sentiment": "neutral",
+      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
+      "collectedAt": "2026-12-03T19:28:30.240Z"
+    },
+    {
+      "id": "2603527225d66f5ac5f6",
+      "title": "TPAO'nun yerlileştirme kapsamındaki alımlarıyla yüzde 35 tasarruf sağlandı",
+      "summary": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye Petrolleri Anonim Ortaklığının (TPAO) geçen yıl 23 proje için yerlileştirme kapsamında yaptığı alımların 1 milyar 261 milyon liraya ulaştığını ve bu alımlarda ortalama yüzde 35 tasarruf sağlandığını bildirdi.",
+      "source": "TRT Haber",
+      "feedId": "trt-economy",
+      "url": "https://www.trthaber.com/haber/ekonomi/tpaonun-yerlilestirme-kapsamindaki-alimlariyla-yuzde-35-tasarruf-saglandi-965321.html",
+      "publishedAt": "2026-12-03T09:45:00.000Z",
+      "category": "MACRO",
+      "sentiment": "neutral",
+      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
+      "collectedAt": "2026-12-03T19:28:30.240Z"
+    },
+    {
+      "id": "af47f0e7b611647cd66c",
+      "title": "Bakan Şimşek: Kira enflasyonu son 30 aydır kesintisiz geriliyor",
+      "summary": "Hazine ve Maliye Bakanı Mehmet Şimşek, bugün açıklanan aylık 1,11 olan enflasyon verisiyle ilgili, \"Son 30 aydır kesintisiz gerileyen yıllık kira enflasyonu kasımda yüzde 38,6 olurken bu grupta düşüş eğilimi belirginleşti\" açıklamasında bulundu.",
+      "source": "TRT Haber",
+      "feedId": "trt-economy",
+      "url": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-kira-enflasyonu-son-30-aydir-kesintisiz-geriliyor-965311.html",
+      "publishedAt": "2026-12-03T08:25:00.000Z",
+      "category": "MACRO",
+      "sentiment": "positive",
+      "sentimentReason": "Enflasyon, işsizlik veya maliyet düşüşü",
+      "collectedAt": "2026-12-03T19:28:30.240Z"
+    },
+    {
+      "id": "77b8158b259fb8773cb9",
+      "title": "Türkiye'nin kültürel hizmet ihracatı 2,4 milyar dolara yaklaştı",
+      "summary": "Türkiye'nin kültürel hizmet ihracatı, 2025'te bir önceki yıla göre yüzde 35,4 artarak 1 milyar 743,1 milyon dolardan 2 milyar 359,5 milyon dolara çıktı.",
+      "source": "TRT Haber",
+      "feedId": "trt-economy",
+      "url": "https://www.trthaber.com/haber/ekonomi/turkiyenin-kulturel-hizmet-ihracati-24-milyar-dolara-yaklasti-965309.html",
+      "publishedAt": "2026-12-03T08:24:00.000Z",
+      "category": "MACRO",
+      "sentiment": "neutral",
+      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
+      "collectedAt": "2026-12-03T19:28:30.240Z"
+    },
+    {
+      "id": "b3222b78bd2255a9c3bd",
+      "title": "Kasım ihracatı 24,6 milyar dolara ulaştı",
+      "summary": "Ticaret Bakanı Bolat, kasımda mal ihracatının geçen yılın aynı dönemine göre yüzde 9,1 artarak 24,6 milyar dolara yükseldiğini bildirdi.",
+      "source": "TRT Haber",
+      "feedId": "trt-economy",
+      "url": "https://www.trthaber.com/haber/ekonomi/kasim-ihracati-246-milyar-dolara-ulasti-965300.html",
+      "publishedAt": "2026-12-03T07:57:00.000Z",
+      "category": "MACRO",
+      "sentiment": "neutral",
+      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
+      "collectedAt": "2026-12-03T19:28:30.240Z"
+    },
+    {
+      "id": "b327e33a6b039e42a5a4",
+      "title": "Kasımda fiyatı en çok artan ve azalan ürünler belli oldu",
+      "summary": "Tüketici fiyatları bazında kasımda en yüksek fiyat artışı yüzde 23,14 ile kişisel ulaşım araçları için diğer yakıtlarda görülürken en çok ucuzlayan ürün yüzde 13,19 ile içecek hazırlamada kullanılan küçük aletler oldu.",
+      "source": "TRT Haber",
+      "feedId": "trt-economy",
+      "url": "https://www.trthaber.com/haber/ekonomi/kasimda-fiyati-en-cok-artan-ve-azalan-urunler-belli-oldu-965296.html",
+      "publishedAt": "2026-12-03T07:36:00.000Z",
+      "category": "MACRO",
+      "sentiment": "neutral",
+      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
+      "collectedAt": "2026-12-03T19:28:30.240Z"
+    },
+    {
+      "id": "53066cc3d0b0f5166f70",
+      "title": "Memur ve memur emeklisinin 5 aylık zam oranı belli oldu",
+      "summary": "Türkiye İstatistik Kurumu (TÜİK) tarafından kasım ayı enflasyon verilerinin açıklanmasıyla, memur ve memur emeklilerinin 5 aylık zam oranı yüzde 7,45, SSK ve Bağ-Kur emeklilerinin ise yüzde 9,49 olarak hesaplandı.",
+      "source": "TRT Haber",
+      "feedId": "trt-economy",
+      "url": "https://www.trthaber.com/haber/ekonomi/memur-ve-memur-emeklisinin-5-aylik-zam-orani-belli-oldu-965293.html",
+      "publishedAt": "2026-12-03T07:08:00.000Z",
+      "category": "MACRO",
+      "sentiment": "neutral",
+      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
+      "collectedAt": "2026-12-03T19:28:30.240Z"
+    },
+    {
+      "id": "3c11a161266733a43c81",
+      "title": "Borsa güne 11.145,66 puandan başladı",
+      "summary": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,34 yükselişle 11.145,66 puandan başladı.",
+      "source": "TRT Haber",
+      "feedId": "trt-economy",
+      "url": "https://www.trthaber.com/haber/ekonomi/borsa-gune-1114566-puandan-basladi-965292.html",
+      "publishedAt": "2026-12-03T07:04:00.000Z",
+      "category": "BIST",
+      "sentiment": "positive",
+      "sentimentReason": "Varlık veya endeks fiyatında yükseliş",
+      "collectedAt": "2026-12-03T19:28:30.240Z"
+    },
+    {
+      "id": "8d8b1a9665a9a41f5140",
+      "title": "Kasım enflasyonu açıklandı",
+      "summary": "Tüketici Fiyat Endeksi (TÜFE), kasımda aylık bazda yüzde 1,11, yıllık bazda yüzde 30,08 oldu.",
+      "source": "TRT Haber",
+      "feedId": "trt-economy",
+      "url": "https://www.trthaber.com/haber/ekonomi/kasim-enflasyonu-aciklandi-965288.html",
+      "publishedAt": "2026-12-03T07:00:00.000Z",
+      "category": "MACRO",
+      "sentiment": "neutral",
+      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
+      "collectedAt": "2026-12-03T19:28:30.240Z"
+    },
+    {
+      "id": "a41fdce22b774b69caa8",
+      "title": "Altın güne yükselişle başladı, işte fiyatlar...",
+      "summary": "Gram altın, güne yükselişle başlamasının ardından 5 bin 990 liradan işlem görüyor. Çeyrek altın 10 bin 67 liradan, Cumhuriyet altını 40 bin 40 liradan satılıyor.",
+      "source": "TRT Haber",
+      "feedId": "trt-economy",
+      "url": "https://www.trthaber.com/haber/ekonomi/altin-gune-yukselisle-basladi-iste-fiyatlar-965287.html",
+      "publishedAt": "2026-12-03T06:54:00.000Z",
+      "category": "MACRO",
+      "sentiment": "positive",
+      "sentimentReason": "Varlık veya endeks fiyatında yükseliş",
+      "collectedAt": "2026-12-03T19:28:30.240Z"
+    },
+    {
+      "id": "13f9613447764cdccebe",
+      "title": "Karayolları Genel Müdürlüğü 14 sözleşmeli personel alacak",
+      "summary": "Karayolları Genel Müdürlüğü (KGM), 14 sözleşmeli personel istihdam edecek. KGM'nin konuya ilişkin ilanı, Resmi Gazete'de yayımlandı.",
+      "source": "TRT Haber",
+      "feedId": "trt-economy",
+      "url": "https://www.trthaber.com/haber/ekonomi/karayollari-genel-mudurlugu-14-sozlesmeli-personel-alacak-965281.html",
+      "publishedAt": "2026-12-03T05:55:00.000Z",
+      "category": "MACRO",
+      "sentiment": "neutral",
+      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
+      "collectedAt": "2026-12-03T19:28:30.240Z"
+    },
+    {
+      "id": "387fda72fdb547f24a67",
+      "title": "Kasım ayı enflasyon rakamları bugün açıklanacak",
+      "summary": "Kasım ayına ilişkin enflasyon rakamları bugün açıklanacak. Tüketici Fiyat Endeksi, ekim ayında bir önceki aya kıyasla yüzde 2,58 artarken, yıllık bazda yüzde 29,77 olarak gerçekleşmişti.",
+      "source": "TRT Haber",
+      "feedId": "trt-economy",
+      "url": "https://www.trthaber.com/haber/ekonomi/kasim-ayi-enflasyon-rakamlari-bugun-aciklanacak-965257.html",
+      "publishedAt": "2026-12-02T21:12:00.000Z",
+      "category": "MACRO",
+      "sentiment": "positive",
+      "sentimentReason": "Varlık veya endeks fiyatında yükseliş",
+      "collectedAt": "2026-12-03T19:28:30.240Z"
+    },
+    {
       "id": "76309f1f67afb9958870",
       "title": "Altın fiyatlarında son durum",
       "summary": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 60 bin liraya geriledi.",
@@ -12,7 +233,7 @@
       "category": "BIST",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "5e313324fee720ae9b9e",
@@ -25,7 +246,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "03236b042f66071a0e54",
@@ -38,7 +259,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "0ff3b02e093831a16327",
@@ -51,7 +272,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "d4b320b3239b7decf5cd",
@@ -64,7 +285,7 @@
       "category": "MACRO",
       "sentiment": "negative",
       "sentimentReason": "Enflasyon, işsizlik veya maliyet artışı",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "fb0628b4e4f5bc66730a",
@@ -77,7 +298,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "3dac17daded30873bc19",
@@ -90,7 +311,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "7f48f6c2972138a72c76",
@@ -103,7 +324,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "f5a9f2bb54a0d2ca1b44",
@@ -116,7 +337,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "e5693b8181fb998cfc46",
@@ -129,7 +350,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "d4b270f663c902f6cc83",
@@ -142,7 +363,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "045cafc23127782c7a74",
@@ -155,7 +376,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "b5c5fd284b18df20b752",
@@ -168,7 +389,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "05551a09f16bf41ad9af",
@@ -181,7 +402,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "ae668da32ba34988ecbb",
@@ -194,7 +415,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "8aa9441f0623b90b2f33",
@@ -207,7 +428,7 @@
       "category": "BIST",
       "sentiment": "positive",
       "sentimentReason": "Varlık veya endeks fiyatında yükseliş",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "9652e4a122b3409b6dbb",
@@ -220,7 +441,7 @@
       "category": "MACRO",
       "sentiment": "negative",
       "sentimentReason": "Varlık veya endeks fiyatında düşüş",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "6156e6b49dc2c2343120",
@@ -233,7 +454,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "d295aad0d8e4b4797f5d",
@@ -246,7 +467,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "ba1283dbb13dadcf4ac1",
@@ -259,7 +480,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "cb85694818679a467483",
@@ -272,7 +493,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "33d00bb405dd8ec9c3e7",
@@ -285,7 +506,7 @@
       "category": "BIST",
       "sentiment": "positive",
       "sentimentReason": "Varlık veya endeks fiyatında yükseliş",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "c95c08682987c75ebfed",
@@ -298,7 +519,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "1553d5b1aa7308284a3f",
@@ -311,7 +532,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "fe1f46f2ce856659c4c1",
@@ -324,7 +545,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "37bed119b4b43f0c69ba",
@@ -337,7 +558,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "d2014d31d20632beb489",
@@ -350,7 +571,7 @@
       "category": "BIST",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "bd06bf4fcf918abbe92d",
@@ -363,7 +584,7 @@
       "category": "BIST",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "4ea8be6da56d064fb3ed",
@@ -376,7 +597,7 @@
       "category": "MACRO",
       "sentiment": "negative",
       "sentimentReason": "Varlık veya endeks fiyatında düşüş",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "628d41474ba65f1da5a3",
@@ -389,7 +610,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "958cfd6451b5703fdae1",
@@ -402,7 +623,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "6c346936e7266a49872f",
@@ -415,7 +636,7 @@
       "category": "BIST",
       "sentiment": "positive",
       "sentimentReason": "Varlık veya endeks fiyatında yükseliş",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "f60156b223a244122742",
@@ -428,7 +649,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "5ef792c0e91bd9761156",
@@ -441,7 +662,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "dc1b5aaca7a11c3da988",
@@ -454,7 +675,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "fdc8222d56a7230cfdeb",
@@ -467,7 +688,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "1e87fa22d6e305e371ef",
@@ -480,7 +701,7 @@
       "category": "MACRO",
       "sentiment": "positive",
       "sentimentReason": "Varlık veya endeks fiyatında yükseliş",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "5464dab0b321381e1c1e",
@@ -493,7 +714,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "c06e290aa96438e20442",
@@ -506,7 +727,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "c71e2de4e6710d718e48",
@@ -519,7 +740,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "6592ea9ab0592bf13a93",
@@ -532,7 +753,7 @@
       "category": "BIST",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "3a9a1bf04e7bd4e78009",
@@ -545,7 +766,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "45667e25af6de4aea3be",
@@ -558,228 +779,7 @@
       "category": "MACRO",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
-    },
-    {
-      "id": "a099f001ce2a16e3661a",
-      "title": "Cevdet Yılmaz: Gençlerimizin ve kadınlarımızın istihdam imkanlarını genişletmeyi amaçlıyoruz",
-      "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, \"Mesleki ve teknik eğitimin etkinliğini artırarak işgücümüzü dijital ve yeşil dönüşümün gerektirdiği becerilerle güçlendirmeyi, yeni nesil çalışma modellerini geliştirerek özellikle gençlerimizin ve kadınlarımızın istihdam imkanlarını genişletmeyi amaçlıyoruz\" ifadelerini kullandı.",
-      "source": "TRT Haber",
-      "feedId": "trt-economy",
-      "url": "https://www.trthaber.com/haber/ekonomi/cevdet-yilmaz-genclerimizin-ve-kadinlarimizin-istihdam-imkanlarini-genisletmeyi-amacliyoruz-964906.html",
-      "publishedAt": "2026-11-30T12:01:00.000Z",
-      "category": "MACRO",
-      "sentiment": "neutral",
-      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
-    },
-    {
-      "id": "ab20eca28a6e2cd01926",
-      "title": "Organize tarım bölgelerinde 12 bin kişiye istihdam sağlandı",
-      "summary": "Türkiye'de faaliyete geçen 16 organize tarım bölgesinde (OTB) 12 bin kişilik doğrudan istihdam, yıllık 75 bin ton bitkisel üretim ve 200 bin büyükbaş besi kapasitesi oluşturulurken yeni 11 bölgenin daha altyapısının tamamlanması öngörülüyor.",
-      "source": "TRT Haber",
-      "feedId": "trt-economy",
-      "url": "https://www.trthaber.com/haber/ekonomi/organize-tarim-bolgelerinde-12-bin-kisiye-istihdam-saglandi-964892.html",
-      "publishedAt": "2026-11-30T10:37:00.000Z",
-      "category": "MACRO",
-      "sentiment": "neutral",
-      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
-    },
-    {
-      "id": "c6e37d1d435103d4e6b8",
-      "title": "Gözler Türkiye ekonomisinin büyüme verisinde",
-      "summary": "Türkiye ekonomisinin bu yılın üçüncü çeyreğine ilişkin büyüme rakamları yarın kamuoyuyla paylaşılacak.",
-      "source": "TRT Haber",
-      "feedId": "trt-economy",
-      "url": "https://www.trthaber.com/haber/ekonomi/gozler-turkiye-ekonomisinin-buyume-verisinde-964888.html",
-      "publishedAt": "2026-11-30T10:19:00.000Z",
-      "category": "MACRO",
-      "sentiment": "neutral",
-      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
-    },
-    {
-      "id": "8f7960b6a1e2b43dcf3b",
-      "title": "Türkiye'nin ihracatı ekimde 25 milyar 874 milyon dolar oldu",
-      "summary": "Türkiye'nin ihracatı ekimde geçen yılın aynı ayına kıyasla yüzde 8 artarak 25 milyar 874 milyon dolar, ithalatı yüzde 3,4 yükselişle 32 milyar 580 milyon dolar olarak gerçekleşti.",
-      "source": "TRT Haber",
-      "feedId": "trt-economy",
-      "url": "https://www.trthaber.com/haber/ekonomi/turkiyenin-ihracati-ekimde-25-milyar-874-milyon-dolar-oldu-964864.html",
-      "publishedAt": "2026-11-30T07:30:00.000Z",
-      "category": "MACRO",
-      "sentiment": "neutral",
-      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
-    },
-    {
-      "id": "61fa531df2c82ee045b8",
-      "title": "Gabar'da üretim 75 milyon varili aştı",
-      "summary": "Türkiye’nin en kaliteli petrolünün çıkarıldığı Şırnak’ın Gabar bölgesinde, bugüne kadar elde edilen miktar 75 milyon varili aştı. Günlük üretimin 84 bin varile ulaştığı bölgede, 135 milyon varillik keşfin gerçekleştirildiği Gaziler ve Çardaklı sahalarında da ekim ayı itibarıyla üretime geçildi.",
-      "source": "TRT Haber",
-      "feedId": "trt-economy",
-      "url": "https://www.trthaber.com/haber/ekonomi/gabarda-uretim-75-milyon-varili-asti-964863.html",
-      "publishedAt": "2026-11-30T07:22:00.000Z",
-      "category": "MACRO",
-      "sentiment": "neutral",
-      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
-    },
-    {
-      "id": "8df4e60145255c9163e6",
-      "title": "Hizmet Üretici Fiyat Endeksi ekimde arttı",
-      "summary": "Hizmet Üretici Fiyat Endeksi (H-ÜFE), ekimde aylık bazda yüzde 1,07, yıllık bazda yüzde 34,4 artış gösterdi.",
-      "source": "TRT Haber",
-      "feedId": "trt-economy",
-      "url": "https://www.trthaber.com/haber/ekonomi/hizmet-uretici-fiyat-endeksi-ekimde-artti-964861.html",
-      "publishedAt": "2026-11-30T07:17:00.000Z",
-      "category": "MACRO",
-      "sentiment": "positive",
-      "sentimentReason": "Varlık veya endeks fiyatında yükseliş",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
-    },
-    {
-      "id": "ae2457befe934517d38e",
-      "title": "Borsa yeni haftaya 10.054,83 puandan başladı",
-      "summary": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,71 yükselişle 10.054,83 puandan başladı.",
-      "source": "TRT Haber",
-      "feedId": "trt-economy",
-      "url": "https://www.trthaber.com/haber/ekonomi/borsa-yeni-haftaya-1005483-puandan-basladi-964856.html",
-      "publishedAt": "2026-11-30T07:03:00.000Z",
-      "category": "BIST",
-      "sentiment": "positive",
-      "sentimentReason": "Varlık veya endeks fiyatında yükseliş",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
-    },
-    {
-      "id": "8d368b4cde8cc806ecb5",
-      "title": "İşsizlik rakamları açıklandı",
-      "summary": "Türkiye'de işsizlik oranı, ekimde bir önceki aya göre 0,1 puan azalarak yüzde 8,3 oldu. Bu dönemde işsiz sayısı 2 milyon 937 bin kişi olarak belirlendi.",
-      "source": "TRT Haber",
-      "feedId": "trt-economy",
-      "url": "https://www.trthaber.com/haber/ekonomi/issizlik-rakamlari-aciklandi-964854.html",
-      "publishedAt": "2026-11-30T07:00:00.000Z",
-      "category": "MACRO",
-      "sentiment": "positive",
-      "sentimentReason": "Enflasyon, işsizlik veya maliyet düşüşü",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
-    },
-    {
-      "id": "a5921498d5bb56deffdd",
-      "title": "Küresel piyasalar haftaya pozitif başladı",
-      "summary": "Küresel piyasalar, ABD'de istihdam verilerinin ve yapay zeka alanında önemli gelişmelerin takip edileceği haftaya pozitif bir seyirle başladı.",
-      "source": "TRT Haber",
-      "feedId": "trt-economy",
-      "url": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalar-haftaya-pozitif-basladi-964852.html",
-      "publishedAt": "2026-11-30T06:49:00.000Z",
-      "category": "MACRO",
-      "sentiment": "neutral",
-      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
-    },
-    {
-      "id": "808d1d1043acafd06ca1",
-      "title": "Altın haftaya yükselişle başladı",
-      "summary": "Gram altın, haftanın ilk işlem gününe yükselişle başlamasının ardından 5 bin 990 liradan işlem görüyor. Çeyrek altın 10 bin 180 liradan, cumhuriyet altını 40 bin 601 liradan satılıyor.",
-      "source": "TRT Haber",
-      "feedId": "trt-economy",
-      "url": "https://www.trthaber.com/haber/ekonomi/altin-haftaya-yukselisle-basladi-964849.html",
-      "publishedAt": "2026-11-30T06:25:00.000Z",
-      "category": "MACRO",
-      "sentiment": "positive",
-      "sentimentReason": "Varlık veya endeks fiyatında yükseliş",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
-    },
-    {
-      "id": "69b46d7880ae0bf3c407",
-      "title": "Adana'da kaçak tütün üretimi yapılan 2 fabrikaya operasyon",
-      "summary": "Ticaret Bakanlığı Gümrük Muhafaza ekiplerince Adana'da kaçak tütün üretimi yapan 2 fabrikaya düzenlenen operasyonda, gümrüklenmiş değeri 204 milyon 760 bin lira olan makine ve üretim malzemesi ele geçirildi, 1 şüpheli gözaltına alındı.",
-      "source": "TRT Haber",
-      "feedId": "trt-economy",
-      "url": "https://www.trthaber.com/haber/ekonomi/adanada-kacak-tutun-uretimi-yapilan-2-fabrikaya-operasyon-964842.html",
-      "publishedAt": "2026-11-30T05:34:00.000Z",
-      "category": "MACRO",
-      "sentiment": "neutral",
-      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
-    },
-    {
-      "id": "272fefb9c852b450f7bd",
-      "title": "Kasım ayı enflasyonu salı günü açıklanacak",
-      "summary": "Kasım ayına ilişkin enflasyon rakamları perşembe günü açıklanacak. Tüketici Fiyat Endeksi, ekim ayında bir önceki aya kıyasla yüzde 2,58 artarken, yıllık bazda yüzde 29,77 olarak gerçekleşmişti.",
-      "source": "TRT Haber",
-      "feedId": "trt-economy",
-      "url": "https://www.trthaber.com/haber/ekonomi/kasim-ayi-enflasyonu-sali-gunu-aciklanacak-964831.html",
-      "publishedAt": "2026-11-30T03:15:00.000Z",
-      "category": "MACRO",
-      "sentiment": "positive",
-      "sentimentReason": "Varlık veya endeks fiyatında yükseliş",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
-    },
-    {
-      "id": "561c895fa0370bb69305",
-      "title": "Asgari ücret maratonu başlıyor",
-      "summary": "Milyonlarca çalışanı ilgilendiren yeni asgari ücreti belirleme çalışmaları kapsamında, hükümet, işçi ve işveren tarafı görüşmelere aralık ayında başlayacak.",
-      "source": "TRT Haber",
-      "feedId": "trt-economy",
-      "url": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-maratonu-basliyor-964824.html",
-      "publishedAt": "2026-11-29T21:40:00.000Z",
-      "category": "MACRO",
-      "sentiment": "neutral",
-      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
-    },
-    {
-      "id": "4fb59c635885d8ebdc27",
-      "title": "TCMB Başkanı Karahan: Makroekonomik temellerimiz sağlam, TL talebi güçlü şekilde devam ediyor",
-      "summary": "Merkez Bankası Başkanı Fatih Karahan, makroekonomik temellerin sağlam olduğunu ve önümüzdeki sürecin de istikrarla yönetileceğini vurguladı.",
-      "source": "TRT Haber",
-      "feedId": "trt-economy",
-      "url": "https://www.trthaber.com/haber/ekonomi/tcmb-baskani-karahan-makroekonomik-temellerimiz-saglam-tl-talebi-guclu-sekilde-devam-ediyor-964803.html",
-      "publishedAt": "2026-11-29T11:51:00.000Z",
-      "category": "MACRO",
-      "sentiment": "neutral",
-      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
-    },
-    {
-      "id": "07c92eced2f09269a333",
-      "title": "Tescilli Maraş cevizi dünya pazarında: 25 ülkede yetiştiriliyor, 15 ülkeye ihraç ediliyor",
-      "summary": "Kahramanmaraş Sütçü İmam Üniversitesi (KSÜ) Ziraat Fakültesinde geliştirilen ve 2009 yılında tescillenen Maraş-18 ceviz çeşidi, 25 ülkede yetiştirilirken meyvesi de 15 ülkeye ihraç ediliyor.",
-      "source": "TRT Haber",
-      "feedId": "trt-economy",
-      "url": "https://www.trthaber.com/haber/ekonomi/tescilli-maras-cevizi-dunya-pazarinda-25-ulkede-yetistiriliyor-15-ulkeye-ihrac-ediliyor-964793.html",
-      "publishedAt": "2026-11-29T10:04:00.000Z",
-      "category": "MACRO",
-      "sentiment": "neutral",
-      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
-    },
-    {
-      "id": "b1719eebb02fa307c826",
-      "title": "İkinci el araç alım satımında dolandırıcılık uyarısı",
-      "summary": "Ticaret Bakanlığı, vatandaşların ikinci el araç alım satım işlemlerinde maddi kayıp ve mağduriyet yaşamamaları için dolandırıcılık girişimlerine karşı dikkatli olmaları çağrısında bulundu.",
-      "source": "TRT Haber",
-      "feedId": "trt-economy",
-      "url": "https://www.trthaber.com/haber/ekonomi/ikinci-el-arac-alim-satiminda-dolandiricilik-uyarisi-964792.html",
-      "publishedAt": "2026-11-29T09:46:00.000Z",
-      "category": "MACRO",
-      "sentiment": "neutral",
-      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
-    },
-    {
-      "id": "7c1275175a7a6676c203",
-      "title": "Marmarabirlik ihracatta çıtayı 40 milyon dolara çıkardı",
-      "summary": "İhracatta geçen yılı 35 milyon dolarlık rekorla tamamlayan Marmara Zeytin Tarım Satış Kooperatifleri Birliği (Marmarabirlik), bu sene 40 milyon dolarlık dış satıma ulaşmayı hedefliyor.",
-      "source": "TRT Haber",
-      "feedId": "trt-economy",
-      "url": "https://www.trthaber.com/haber/ekonomi/marmarabirlik-ihracatta-citayi-40-milyon-dolara-cikardi-964791.html",
-      "publishedAt": "2026-11-29T09:45:00.000Z",
-      "category": "MACRO",
-      "sentiment": "neutral",
-      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.887Z"
+      "collectedAt": "2026-12-03T19:28:30.240Z"
     },
     {
       "id": "8b8076f20ed9f6495369",
@@ -792,7 +792,7 @@
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.787Z"
+      "collectedAt": "2026-12-03T19:28:30.048Z"
     },
     {
       "id": "01a5c416ba7047a46d09",
@@ -805,7 +805,7 @@
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.787Z"
+      "collectedAt": "2026-12-03T19:28:30.048Z"
     },
     {
       "id": "5070fbb0b4ec61139297",
@@ -818,7 +818,7 @@
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.787Z"
+      "collectedAt": "2026-12-03T19:28:30.048Z"
     },
     {
       "id": "ce3422f114bcc40bd061",
@@ -831,7 +831,7 @@
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.787Z"
+      "collectedAt": "2026-12-03T19:28:30.048Z"
     },
     {
       "id": "6b888ae6370638d343b4",
@@ -844,7 +844,7 @@
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.787Z"
+      "collectedAt": "2026-12-03T19:28:30.048Z"
     },
     {
       "id": "ced38aab47980a9fdb5d",
@@ -857,7 +857,7 @@
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.787Z"
+      "collectedAt": "2026-12-03T19:28:30.048Z"
     },
     {
       "id": "888c997f6f5aa1113268",
@@ -870,7 +870,7 @@
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.787Z"
+      "collectedAt": "2026-12-03T19:28:30.048Z"
     },
     {
       "id": "2f35b7c563f4ac8b3bc5",
@@ -883,7 +883,7 @@
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.787Z"
+      "collectedAt": "2026-12-03T19:28:30.048Z"
     },
     {
       "id": "f2e3018ce6bf1751a2f3",
@@ -896,7 +896,7 @@
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.787Z"
+      "collectedAt": "2026-12-03T19:28:30.048Z"
     },
     {
       "id": "52093f454fd05226ac00",
@@ -909,7 +909,7 @@
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.787Z"
+      "collectedAt": "2026-12-03T19:28:30.048Z"
     },
     {
       "id": "6a89018ebd552bf52014",
@@ -922,7 +922,7 @@
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.787Z"
+      "collectedAt": "2026-12-03T19:28:30.048Z"
     },
     {
       "id": "00009a421e4e16476c6f",
@@ -935,7 +935,7 @@
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.787Z"
+      "collectedAt": "2026-12-03T19:28:30.048Z"
     },
     {
       "id": "c25d2e83149d7230d9cd",
@@ -948,7 +948,7 @@
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.787Z"
+      "collectedAt": "2026-12-03T19:28:30.048Z"
     },
     {
       "id": "2a538393bceaa99ba40f",
@@ -961,7 +961,7 @@
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.787Z"
+      "collectedAt": "2026-12-03T19:28:30.048Z"
     },
     {
       "id": "58bc7856b7cca52e51e9",
@@ -974,397 +974,397 @@
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.787Z"
+      "collectedAt": "2026-12-03T19:28:30.048Z"
     },
     {
-      "id": "84b227d8a9483bcc3d87",
-      "title": "Tuğçelik, kayıtlı sermaye tavanını 5 milyar TL’ye yükseltti",
+      "id": "96b0ff1176ed3ebc06d0",
+      "title": "Bien Yapı, 200 milyon TL tahvilinin 1. kupon oranı %22,956 oldu",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-bist",
-      "url": "https://tr.investing.com/news/global-filings/tugcelik-kaytl-sermaye-tavann-5-milyar-tlye-yukseltti-93CH-4180100",
-      "publishedAt": "2026-12-02T15:21:23.000Z",
+      "url": "https://tr.investing.com/news/global-filings/bien-yap-200-milyon-tl-tahvilinin-1-kupon-oran-22956-oldu-93CH-4182025",
+      "publishedAt": "2026-12-03T15:11:51.000Z",
       "category": "BIST",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.515Z"
+      "collectedAt": "2026-12-03T19:28:29.992Z"
     },
     {
-      "id": "6a2ec0ae16ef896c59bb",
-      "title": "A1 Capital, 1 milyar TL’lik finansman bonosu ihracını tamamladı",
+      "id": "33385c6b65aa6a9f337f",
+      "title": "Hidropar, 2025 net dönem zararı açıkladı; temettü dağıtılmayacak",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-bist",
-      "url": "https://tr.investing.com/news/global-filings/a1-capital-1-milyar-tllik-finansman-bonosu-ihracn-tamamlad-93CH-4180097",
-      "publishedAt": "2026-12-02T15:19:47.000Z",
+      "url": "https://tr.investing.com/news/global-filings/hidropar-2025-net-donem-zarar-acklad-temettu-dagtlmayacak-93CH-4182016",
+      "publishedAt": "2026-12-03T15:09:48.000Z",
       "category": "BIST",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.515Z"
+      "collectedAt": "2026-12-03T19:28:29.992Z"
     },
     {
-      "id": "3befc186ae5360518cb2",
-      "title": "Tuğçelik, 2025 yılı için kâr payı dağıtmama kararı aldı",
+      "id": "a02c56fb58cd7e507b22",
+      "title": "Hidropar, Yönetim Kurulu Başkanlığı’na Diyadin Kasımoğlu’nu seçti",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-bist",
-      "url": "https://tr.investing.com/news/global-filings/tugcelik-2025-yl-icin-kar-pay-dagtmama-karar-ald-93CH-4180091",
-      "publishedAt": "2026-12-02T15:18:04.000Z",
+      "url": "https://tr.investing.com/news/global-filings/hidropar-yonetim-kurulu-baskanlgna-diyadin-kasmoglunu-secti-93CH-4182011",
+      "publishedAt": "2026-12-03T15:07:49.000Z",
       "category": "BIST",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.515Z"
+      "collectedAt": "2026-12-03T19:28:29.992Z"
     },
     {
-      "id": "f5f1736bc4ff6aa8eb84",
-      "title": "Tuğçelik, Mehmet Nergiz’i Yönetim Kurulu Başkanı olarak atadı",
+      "id": "1db81e2269f24d5e2d0e",
+      "title": "Reeder Teknoloji, e-ticaret satışları %134,7 artışla 8,2 milyon TL’ye çıktı",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-bist",
-      "url": "https://tr.investing.com/news/global-filings/tugcelik-mehmet-nergizi-yonetim-kurulu-baskan-olarak-atad-93CH-4180087",
-      "publishedAt": "2026-12-02T15:16:35.000Z",
+      "url": "https://tr.investing.com/news/global-filings/reeder-teknoloji-eticaret-satslar-1347-artsla-82-milyon-tlye-ckt-93CH-4182006",
+      "publishedAt": "2026-12-03T15:06:11.000Z",
       "category": "BIST",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.515Z"
+      "collectedAt": "2026-12-03T19:28:29.992Z"
     },
     {
-      "id": "2590a070b15aadf52733",
-      "title": "Türk Telekom, 2029 vadeli Eurobond’undan 10 milyon dolar geri satın aldı",
+      "id": "3c7fbe1a8b8686e913ca",
+      "title": "Hidropar, Yönetim Kurulu Başkanlığı’na Diyadin Kasımoğlu’nu seçti",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-bist",
-      "url": "https://tr.investing.com/news/global-filings/turk-telekom-2029-vadeli-eurobondundan-10-milyon-dolar-geri-satn-ald-93CH-4180080",
-      "publishedAt": "2026-12-02T15:15:19.000Z",
+      "url": "https://tr.investing.com/news/global-filings/hidropar-yonetim-kurulu-baskanlgna-diyadin-kasmoglunu-secti-93CH-4182003",
+      "publishedAt": "2026-12-03T15:04:24.000Z",
       "category": "BIST",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.515Z"
+      "collectedAt": "2026-12-03T19:28:29.992Z"
     },
     {
-      "id": "ae80fec11f89752cb5ff",
-      "title": "Emlak Varlık Kiralama, 3 milyar TL’lik kira sertifikası ihracına onay verdi",
+      "id": "8c52e50f298ecac436a9",
+      "title": "[Son Dakika] Tiryaki Agro, 4 milyar TL borçlanma aracı ihracına onay verdi",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-bist",
-      "url": "https://tr.investing.com/news/global-filings/emlak-varlk-kiralama-3-milyar-tllik-kira-sertifikas-ihracna-onay-verdi-93CH-4180075",
-      "publishedAt": "2026-12-02T15:13:55.000Z",
+      "url": "https://tr.investing.com/news/global-filings/son-dakika-tiryaki-agro-4-milyar-tl-borclanma-arac-ihracna-onay-verdi-93CH-4181831",
+      "publishedAt": "2026-12-03T14:11:19.000Z",
       "category": "BIST",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.515Z"
+      "collectedAt": "2026-12-03T19:28:29.992Z"
     },
     {
-      "id": "7da526ec54d71d7b912a",
-      "title": "Emlak Varlık Kiralama, 20 milyon USD’lik sukuk ihracına karar verdi",
+      "id": "34a8cc4bcda7b69967c6",
+      "title": "Hun Yenilenebilir Enerji, Sinosure’dan 42 milyon Euro niyet mektubu aldı",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-bist",
-      "url": "https://tr.investing.com/news/global-filings/emlak-varlk-kiralama-20-milyon-usdlik-sukuk-ihracna-karar-verdi-93CH-4180071",
-      "publishedAt": "2026-12-02T15:12:10.000Z",
+      "url": "https://tr.investing.com/news/global-filings/hun-yenilenebilir-enerji-sinosuredan-42-milyon-euro-niyet-mektubu-ald-93CH-4181826",
+      "publishedAt": "2026-12-03T14:09:05.000Z",
       "category": "BIST",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.515Z"
+      "collectedAt": "2026-12-03T19:28:29.992Z"
     },
     {
-      "id": "ad7d53e42086891d967c",
-      "title": "Halk Finansal Kiralama, 100 milyon TL’lik finansman bonosu ihraç etti",
+      "id": "a3f53d8f72e027ae6a74",
+      "title": "[Son Dakika] Saha Derecelendirme, TMKŞ Fonu ihraçlarını FD’ye düşürdü",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-bist",
-      "url": "https://tr.investing.com/news/global-filings/halk-finansal-kiralama-100-milyon-tllik-finansman-bonosu-ihrac-etti-93CH-4180066",
-      "publishedAt": "2026-12-02T15:10:40.000Z",
+      "url": "https://tr.investing.com/news/global-filings/son-dakika-saha-derecelendirme-tmks-fonu-ihraclarn-fdye-dusurdu-93CH-4181813",
+      "publishedAt": "2026-12-03T14:07:35.000Z",
       "category": "BIST",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.515Z"
+      "collectedAt": "2026-12-03T19:28:29.992Z"
     },
     {
-      "id": "d5013324dc31f30e869d",
-      "title": "[Son Dakika] Alnus Yatırım, bono ödemesinde 60 milyon TL temerrüde düştü",
+      "id": "728d685f266d721fd979",
+      "title": "Link Bilgisayar, 2025 yılı için temettü dağıtmama kararını genel kurulda onayladı",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-bist",
-      "url": "https://tr.investing.com/news/global-filings/son-dakika-alnus-yatrm-bono-odemesinde-60-milyon-tl-temerrude-dustu-93CH-4180057",
-      "publishedAt": "2026-12-02T15:08:38.000Z",
+      "url": "https://tr.investing.com/news/global-filings/link-bilgisayar-2025-yl-icin-temettu-dagtmama-kararn-genel-kurulda-onaylad-93CH-4181794",
+      "publishedAt": "2026-12-03T14:04:50.000Z",
       "category": "BIST",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.515Z"
+      "collectedAt": "2026-12-03T19:28:29.992Z"
     },
     {
-      "id": "50f28e5e547d6ad8809d",
-      "title": "[Son Dakika] MKK: Üç şirkette borçlanma aracı ödemeleri yapılamadı",
+      "id": "287aa3de23504b363222",
+      "title": "Bilkom, 1,2 milyar TL’lik finansman bonosu ihraç etti",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-bist",
-      "url": "https://tr.investing.com/news/global-filings/son-dakika-mkk-uc-sirkette-borclanma-arac-odemeleri-yaplamad-93CH-4180048",
-      "publishedAt": "2026-12-02T15:06:06.000Z",
+      "url": "https://tr.investing.com/news/global-filings/bilkom-12-milyar-tllik-finansman-bonosu-ihrac-etti-93CH-4181792",
+      "publishedAt": "2026-12-03T14:03:08.000Z",
       "category": "BIST",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.515Z"
+      "collectedAt": "2026-12-03T19:28:29.992Z"
     },
     {
-      "id": "e82953b505d797468d85",
-      "title": "Deere & Company çeyreklik temettüsünü hisse başına 1,70 dolara yükseltti",
+      "id": "736838126c7d64f66f90",
+      "title": "Accuray Helix, Fas’taki klinikte ilk hastalarını tedavi etti",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-companies",
-      "url": "https://tr.investing.com/news/company-news/deere--company-ceyreklik-temettusunu-hisse-basna-170-dolara-yukseltti-93CH-4180243",
-      "publishedAt": "2026-12-02T17:45:06.000Z",
+      "url": "https://tr.investing.com/news/company-news/accuray-helix-fastaki-klinikte-ilk-hastalarn-tedavi-etti-93CH-4182212",
+      "publishedAt": "2026-12-03T19:05:32.000Z",
+      "category": "GLOBAL",
+      "sentiment": "neutral",
+      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
+      "collectedAt": "2026-12-03T19:28:29.895Z"
+    },
+    {
+      "id": "2c585f1c51bb3e1b1095",
+      "title": "Dupont De Nemours hissesi 159,48 dolarlık rekor seviyeye ulaştı",
+      "summary": "",
+      "source": "Investing.com",
+      "feedId": "investing-companies",
+      "url": "https://tr.investing.com/news/company-news/dupont-de-nemours-hissesi-15948-dolarlk-rekor-seviyeye-ulast-93CH-4182211",
+      "publishedAt": "2026-12-03T19:05:10.000Z",
+      "category": "GLOBAL",
+      "sentiment": "neutral",
+      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
+      "collectedAt": "2026-12-03T19:28:29.895Z"
+    },
+    {
+      "id": "886d607090e158a0039a",
+      "title": "Procter & Gamble hissesi 52 haftanın en yüksek seviyesi olan 174,57 dolara ulaştı",
+      "summary": "",
+      "source": "Investing.com",
+      "feedId": "investing-companies",
+      "url": "https://tr.investing.com/news/company-news/procter--gamble-hissesi-52-haftann-en-yuksek-seviyesi-olan-17457-dolara-ulast-93CH-4182200",
+      "publishedAt": "2026-12-03T18:35:11.000Z",
+      "category": "GLOBAL",
+      "sentiment": "neutral",
+      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
+      "collectedAt": "2026-12-03T19:28:29.895Z"
+    },
+    {
+      "id": "ef4940302ece07a2fa56",
+      "title": "Anterix hissesi 113,15 dolarlık rekor seviyeye ulaştı",
+      "summary": "",
+      "source": "Investing.com",
+      "feedId": "investing-companies",
+      "url": "https://tr.investing.com/news/company-news/anterix-hissesi-11315-dolarlk-rekor-seviyeye-ulast-93CH-4182177",
+      "publishedAt": "2026-12-03T17:56:13.000Z",
+      "category": "GLOBAL",
+      "sentiment": "neutral",
+      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
+      "collectedAt": "2026-12-03T19:28:29.895Z"
+    },
+    {
+      "id": "9f71f2b7af9826f221e4",
+      "title": "Emerson Electric hisseleri 172,04 dolarlık rekor seviyeye ulaştı",
+      "summary": "",
+      "source": "Investing.com",
+      "feedId": "investing-companies",
+      "url": "https://tr.investing.com/news/company-news/emerson-electric-hisseleri-17204-dolarlk-rekor-seviyeye-ulast-93CH-4182161",
+      "publishedAt": "2026-12-03T17:35:27.000Z",
       "category": "GLOBAL",
       "sentiment": "positive",
       "sentimentReason": "Varlık veya endeks fiyatında yükseliş",
-      "collectedAt": "2026-12-02T17:52:09.425Z"
+      "collectedAt": "2026-12-03T19:28:29.895Z"
     },
     {
-      "id": "31b5756671c080ef916e",
-      "title": "OnespaWorld Holdings hissesi 33,06 dolar ile tüm zamanların en yüksek seviyesine ulaştı",
+      "id": "c3e4ee5b8d00e38d41bc",
+      "title": "C3.ai hissesi 52 haftanın en düşüğü olan 7,67 dolara geriledi",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-companies",
-      "url": "https://tr.investing.com/news/company-news/onespaworld-holdings-hissesi-3306-dolar-ile-tum-zamanlarn-en-yuksek-seviyesine-ulast-93CH-4180241",
-      "publishedAt": "2026-12-02T17:43:54.000Z",
+      "url": "https://tr.investing.com/news/company-news/c3ai-hissesi-52-haftann-en-dusugu-olan-767-dolara-geriledi-93CH-4182160",
+      "publishedAt": "2026-12-03T17:33:43.000Z",
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.425Z"
+      "collectedAt": "2026-12-03T19:28:29.895Z"
     },
     {
-      "id": "363d4e64298b22fc0b59",
-      "title": "GAMG, ilişkili taraf anlaşmasıyla iki DC geliştirme arsası satın aldı",
+      "id": "cf04032ba52cdb71e547",
+      "title": "Biosenta, kamu ilişkileri direktörü olarak gayrimenkul uzmanını atadı",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-companies",
-      "url": "https://tr.investing.com/news/company-news/gamg-iliskili-taraf-anlasmasyla-iki-dc-gelistirme-arsas-satn-ald-93CH-4180238",
-      "publishedAt": "2026-12-02T17:37:43.000Z",
+      "url": "https://tr.investing.com/news/company-news/biosenta-kamu-iliskileri-direktoru-olarak-gayrimenkul-uzmann-atad-93CH-4182159",
+      "publishedAt": "2026-12-03T17:33:37.000Z",
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.425Z"
+      "collectedAt": "2026-12-03T19:28:29.895Z"
     },
     {
-      "id": "712bf465963ad24ace0c",
-      "title": "Kodiak Sciences hissesi 52 haftanın en yüksek seviyesi olan 120,7 dolara ulaştı",
+      "id": "22aa276b062e458f49ae",
+      "title": "Abits Group, Nasdaq’ta 1’e 22 hisse konsolidasyonunu onayladı",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-companies",
-      "url": "https://tr.investing.com/news/company-news/kodiak-sciences-hissesi-52-haftann-en-yuksek-seviyesi-olan-1207-dolara-ulast-93CH-4180231",
-      "publishedAt": "2026-12-02T17:28:51.000Z",
+      "url": "https://tr.investing.com/news/company-news/abits-group-nasdaqta-1e-22-hisse-konsolidasyonunu-onaylad-93CH-4182138",
+      "publishedAt": "2026-12-03T17:05:45.000Z",
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.425Z"
+      "collectedAt": "2026-12-03T19:28:29.895Z"
     },
     {
-      "id": "d9c74b2a764aca08dfc9",
-      "title": "Axogen hissesi 63,06 dolar ile tüm zamanların en yüksek seviyesine ulaştı",
+      "id": "64f8eeb884f987761c65",
+      "title": "Sunstone Hotel Investors hissesi 52 haftanın en yüksek seviyesi olan 13,23 dolara ulaştı",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-companies",
-      "url": "https://tr.investing.com/news/company-news/axogen-hissesi-6306-dolar-ile-tum-zamanlarn-en-yuksek-seviyesine-ulast-93CH-4180230",
-      "publishedAt": "2026-12-02T17:28:50.000Z",
+      "url": "https://tr.investing.com/news/company-news/sunstone-hotel-investors-hissesi-52-haftann-en-yuksek-seviyesi-olan-1323-dolara-ulast-93CH-4182125",
+      "publishedAt": "2026-12-03T16:47:49.000Z",
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.425Z"
+      "collectedAt": "2026-12-03T19:28:29.895Z"
     },
     {
-      "id": "e4f2749ff8ef28f60808",
-      "title": "Labcorp Holdings hissesi 378,92 dolarlık rekor seviyeye ulaştı",
+      "id": "1e18d26f0d79ba3dfb5e",
+      "title": "Twenty-Six Defense Maritime, Trey Kanaman’ı başkan ve CEO olarak atadı",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-companies",
-      "url": "https://tr.investing.com/news/company-news/labcorp-holdings-hissesi-37892-dolarlk-rekor-seviyeye-ulast-93CH-4180217",
-      "publishedAt": "2026-12-02T17:07:49.000Z",
+      "url": "https://tr.investing.com/news/company-news/twentysix-defense-maritime-trey-kanaman-baskan-ve-ceo-olarak-atad-93CH-4182123",
+      "publishedAt": "2026-12-03T16:45:27.000Z",
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.425Z"
+      "collectedAt": "2026-12-03T19:28:29.895Z"
     },
     {
-      "id": "450ad052e6a153643ec0",
-      "title": "Corning, Constellation Energy yöneticisini yönetim kuruluna atadı",
-      "summary": "",
-      "source": "Investing.com",
-      "feedId": "investing-companies",
-      "url": "https://tr.investing.com/news/company-news/corning-constellation-energy-yoneticisini-yonetim-kuruluna-atad-93CH-4180213",
-      "publishedAt": "2026-12-02T17:05:27.000Z",
-      "category": "GLOBAL",
-      "sentiment": "neutral",
-      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.425Z"
-    },
-    {
-      "id": "5b6327a8b2dd70892d7c",
-      "title": "SharkNinja hissesi 250,85 dolarlık rekor seviyeye ulaştı",
-      "summary": "",
-      "source": "Investing.com",
-      "feedId": "investing-companies",
-      "url": "https://tr.investing.com/news/company-news/sharkninja-hissesi-25085-dolarlk-rekor-seviyeye-ulast-93CH-4180209",
-      "publishedAt": "2026-12-02T17:01:36.000Z",
-      "category": "GLOBAL",
-      "sentiment": "neutral",
-      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.425Z"
-    },
-    {
-      "id": "2fd5a0536fbbb2684f19",
-      "title": "Electrify Collective, Illumisoft Lighting’de C$4,3M’lık pay satın alıyor",
-      "summary": "",
-      "source": "Investing.com",
-      "feedId": "investing-companies",
-      "url": "https://tr.investing.com/news/company-news/electrify-collective-illumisoft-lightingde-c43mlk-pay-satn-alyor-93CH-4180194",
-      "publishedAt": "2026-12-02T16:41:35.000Z",
-      "category": "GLOBAL",
-      "sentiment": "neutral",
-      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.425Z"
-    },
-    {
-      "id": "2c396c774ff83eba2bfa",
-      "title": "Vericel hissesi 52 haftanın en yüksek seviyesi olan 62,4 dolara ulaştı",
-      "summary": "",
-      "source": "Investing.com",
-      "feedId": "investing-companies",
-      "url": "https://tr.investing.com/news/company-news/vericel-hissesi-52-haftann-en-yuksek-seviyesi-olan-624-dolara-ulast-93CH-4180193",
-      "publishedAt": "2026-12-02T16:40:38.000Z",
-      "category": "GLOBAL",
-      "sentiment": "neutral",
-      "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.425Z"
-    },
-    {
-      "id": "011089289f76181d4bdb",
-      "title": "Starbucks, kahve dışında satın almalara açık olduğunu duyurdu",
+      "id": "036c7dfdacc3b18f85eb",
+      "title": "Moderna hissesi neden düşüyor?",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-markets",
-      "url": "https://tr.investing.com/news/stock-market-news/starbucks-kahve-dsnda-satn-almalara-ack-oldugunu-duyurdu-4180234",
-      "publishedAt": "2026-12-02T17:30:03.000Z",
+      "url": "https://tr.investing.com/news/stock-market-news/moderna-hissesi-neden-dusuyor-93CH-4182221",
+      "publishedAt": "2026-12-03T19:19:42.000Z",
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.503Z"
+      "collectedAt": "2026-12-03T19:28:29.975Z"
     },
     {
-      "id": "f9b610ae21aae81cfbc0",
-      "title": "Omnicell, Piper Sandler konferansında yenileme döngüsünü ve bulut stratejisini anlattı",
+      "id": "67854a0a7d2eeb887fe1",
+      "title": "AppLovin hissesi neden düşüyor?",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-markets",
-      "url": "https://tr.investing.com/news/transcripts/omnicell-piper-sandler-konferansnda-yenileme-dongusunu-ve-bulut-stratejisini-anlatt-93CH-4178295",
-      "publishedAt": "2026-12-02T17:23:23.000Z",
+      "url": "https://tr.investing.com/news/stock-market-news/applovin-hissesi-neden-dusuyor-93CH-4182220",
+      "publishedAt": "2026-12-03T19:18:04.000Z",
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.503Z"
+      "collectedAt": "2026-12-03T19:28:29.975Z"
     },
     {
-      "id": "85c4abb79196191ef3af",
-      "title": "Adyen, büyüme planını UBS konferansında genişletti",
+      "id": "0753cf6a44fe5b5fd61e",
+      "title": "CoreWeave hissesi neden bugün yükseliyor?",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-markets",
-      "url": "https://tr.investing.com/news/transcripts/adyen-buyume-plann-odemeler-otesine-tasyor-93CH-4178312",
-      "publishedAt": "2026-12-02T17:22:12.000Z",
+      "url": "https://tr.investing.com/news/stock-market-news/coreweave-hissesi-neden-bugun-yukseliyor-93CH-4182219",
+      "publishedAt": "2026-12-03T19:15:54.000Z",
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.503Z"
+      "collectedAt": "2026-12-03T19:28:29.975Z"
     },
     {
-      "id": "79de18f2e276ae071bf4",
-      "title": "Regal, içecek haklarını Pepsi’den Coca-Cola’ya devretti",
+      "id": "7499133b0727661354c1",
+      "title": "Amazon, uydu ağı için Blue Origin’den 120 ek fırlatma siparişi verdi",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-markets",
-      "url": "https://tr.investing.com/news/stock-market-news/regal-icecek-haklarn-pepsiden-cocacolaya-devretti-4180206",
-      "publishedAt": "2026-12-02T16:53:13.000Z",
+      "url": "https://tr.investing.com/news/stock-market-news/amazon-uydu-ag-icin-blue-originden-120-ek-frlatma-siparisi-verdi-4182218",
+      "publishedAt": "2026-12-03T19:09:29.000Z",
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.503Z"
+      "collectedAt": "2026-12-03T19:28:29.975Z"
     },
     {
-      "id": "a123da1ffed0509ca38e",
-      "title": "Eski Google baş bilim insanı Jeff Dean, yapay zeka girişimi için 1,2 milyar dolar topladı",
+      "id": "2ae617d5ae7944842cf3",
+      "title": "Hosking Partners ve Kelso, Saga’yı uzun vadeli ’özel’ şirket olarak destekliyor",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-markets",
-      "url": "https://tr.investing.com/news/stock-market-news/eski-google-bas-bilim-insan-jeff-dean-yapay-zeka-girisimi-icin-12-milyar-dolar-toplad-4180200",
-      "publishedAt": "2026-12-02T16:44:39.000Z",
+      "url": "https://tr.investing.com/news/stock-market-news/hosking-partners-ve-kelso-sagay-uzun-vadeli-ozel-sirket-olarak-destekliyor-4182204",
+      "publishedAt": "2026-12-03T18:45:48.000Z",
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.503Z"
+      "collectedAt": "2026-12-03T19:28:29.975Z"
     },
     {
-      "id": "5a78fa43198d7ef91aa9",
-      "title": "Big Sky Industrial hissesi neden bugün yükseliyor?",
+      "id": "ccd13dc396f7d074bace",
+      "title": "Hunterbrook ve Bear Cave, SoftBank’ın yapay zeka borç baskısı altında Arm’ı desteklediğini öne sürdü",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-markets",
-      "url": "https://tr.investing.com/news/stock-market-news/big-sky-industrial-hissesi-neden-bugun-yukseliyor-93CH-4180190",
-      "publishedAt": "2026-12-02T16:32:59.000Z",
+      "url": "https://tr.investing.com/news/stock-market-news/hunterbrook-ve-bear-cave-softbankn-yapay-zeka-borc-basks-altnda-arm-destekledigini-one-surdu-4182199",
+      "publishedAt": "2026-12-03T18:32:46.000Z",
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.503Z"
+      "collectedAt": "2026-12-03T19:28:29.975Z"
     },
     {
-      "id": "d547102855e4d34500d6",
-      "title": "Microvision hissesi neden bugün yükseliyor?",
+      "id": "47bd0892379508ee3570",
+      "title": "Cognition AI, 78 milyar dolarlık değerlemeyle 3 milyar dolar fon topladı",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-markets",
-      "url": "https://tr.investing.com/news/stock-market-news/microvision-hissesi-neden-bugun-yukseliyor-93CH-4180189",
-      "publishedAt": "2026-12-02T16:32:50.000Z",
+      "url": "https://tr.investing.com/news/stock-market-news/cognition-ai-78-milyar-dolarlk-degerlemeyle-3-milyar-dolar-fon-toplad-4182188",
+      "publishedAt": "2026-12-03T18:14:20.000Z",
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.503Z"
+      "collectedAt": "2026-12-03T19:28:29.975Z"
     },
     {
-      "id": "69c7a1cda209789f011c",
-      "title": "SEBI, veri ihlalinin ardından yabancı menkul kıymetler konusunda yatırımcıları uyardı",
+      "id": "014f74551ac8bbf5ca90",
+      "title": "TD Cowen, kanser ilacı potansiyeli nedeniyle 2027 için en iyi biyoteknoloji hissesini seçti",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-markets",
-      "url": "https://tr.investing.com/news/stock-market-news/sebi-veri-ihlalinin-ardndan-yabanc-menkul-kymetler-konusunda-yatrmclar-uyard-93CH-4180175",
-      "publishedAt": "2026-12-02T16:21:05.000Z",
+      "url": "https://tr.investing.com/news/stock-market-news/td-cowen-kanser-ilac-potansiyeli-nedeniyle-2027-icin-en-iyi-biyoteknoloji-hissesini-secti-4182184",
+      "publishedAt": "2026-12-03T18:03:28.000Z",
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.503Z"
+      "collectedAt": "2026-12-03T19:28:29.975Z"
     },
     {
-      "id": "ce7f1cba30eed756d31b",
-      "title": "Thor’un Keystone RV’si Oregon tesislerini kapatıyor: 353 işten çıkarma",
+      "id": "deda3f5ac6727d5c001c",
+      "title": "Authentic Brands, True Religion’ı 1 milyar dolar altında satın almak için görüşüyor",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-markets",
-      "url": "https://tr.investing.com/news/stock-market-news/thorun-keystone-rvsi-oregon-tesislerini-kapatyor-353-isci-etkilenecek-4180176",
-      "publishedAt": "2026-12-02T16:20:46.000Z",
+      "url": "https://tr.investing.com/news/stock-market-news/authentic-brands-true-religion-1-milyar-dolar-altnda-satn-almak-icin-gorusuyor-4182173",
+      "publishedAt": "2026-12-03T17:46:40.000Z",
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.503Z"
+      "collectedAt": "2026-12-03T19:28:29.975Z"
     },
     {
-      "id": "a85f36ec122cf4e3e61c",
-      "title": "Vistra ve Diamondback, KKR iştiraki ile 2,3 milyar dolarlık Teksas veri merkezi kuruyor",
+      "id": "e123746de3321fa79fef",
+      "title": "Portekiz’in Caixa Geral’i, BNP Paribas’ın Cetelem birimi için teklif yarışına girdi",
       "summary": "",
       "source": "Investing.com",
       "feedId": "investing-markets",
-      "url": "https://tr.investing.com/news/stock-market-news/vistra-ve-diamondback-kkr-istiraki-ile-23-milyar-dolarlk-teksas-veri-merkezi-kuruyor-4180152",
-      "publishedAt": "2026-12-02T16:02:35.000Z",
+      "url": "https://tr.investing.com/news/stock-market-news/portekizin-caixa-gerali-bnp-paribasn-cetelem-birimi-icin-teklif-yarsna-girdi-4182154",
+      "publishedAt": "2026-12-03T17:22:18.000Z",
       "category": "GLOBAL",
       "sentiment": "neutral",
       "sentimentReason": "Metinden net bir yön çıkarılamadı; faiz kararları ve beklentiler tek başına yön belirtmez.",
-      "collectedAt": "2026-12-02T17:52:09.503Z"
+      "collectedAt": "2026-12-03T19:28:29.975Z"
     }
   ]
 }
