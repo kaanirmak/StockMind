@@ -84,7 +84,7 @@ jobs:
           queries: security-extended,security-and-quality
 
       - name: Perform CodeQL Analysis
-        uses: github/codeql-action/analyze@3ea37a44b6e4e6847c46edae209410d258d548d1 # v4
+        uses: github/codeql-action/analyze@7bac640ac6f64ac363059485c29a32930e1abf66 # v4
         with:
           category: "/language:javascript-typescript"
           wait-for-processing: true
