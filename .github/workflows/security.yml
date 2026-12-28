@@ -77,7 +77,7 @@ jobs:
           persist-credentials: false
 
       - name: Initialize CodeQL
-        uses: github/codeql-action/init@3ea37a44b6e4e6847c46edae209410d258d548d1 # v4
+        uses: github/codeql-action/init@43823006c2d6e078f030f23b810e689de02a1268 # v4
         with:
           languages: javascript-typescript
           build-mode: none
